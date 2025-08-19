@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    /* Navbar background on scroll */
+    .scrolled {
+      background-color: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    /* Project Card Flip */
+    .perspective {
+      perspective: 1000px;
+    }
+    .preserve-3d {
+      transform-style: preserve-3d;
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+    }
+    .rotate-y-180 {
+      transform: rotateY(180deg);
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Navbar -->
+  <header id="navbar" class="fixed w-full z-50 transition-all">
+    <nav class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-purple-600">Atharva Tawde</h1>
+      <ul class="hidden md:flex gap-6 font-medium">
+        <li><a href="#home" class="hover:text-purple-600">Home</a></li>
+        <li><a href="#about" class="hover:text-purple-600">About</a></li>
+        <li><a href="#projects" class="hover:text-purple-600">Projects</a></li>
+        <li><a href="#graphics" class="hover:text-purple-600">Graphics</a></li>
+        <li><a href="#contact" class="hover:text-purple-600">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="h-screen flex flex-col justify-center items-center text-center bg-gradient-to-br from-purple-500 to-indigo-600 text-white"
+  data-aos="fade-up">
+    <h2 class="text-4xl md:text-6xl font-bold mb-4">Hi, I'm Atharva Tawde</h2>
+    <p class="max-w-xl mb-6 text-lg">Computer Science Graduate | Flutter & Kotlin Developer | Graphic Designer</p>
+    <div class="flex gap-4">
+      <a href="#projects" class="px-6 py-3 bg-white text-purple-600 rounded-lg font-semibold hover:bg-gray-200 transition">View Projects</a>
+      <a href="Resume 2.pdf" class="px-6 py-3 border-2 border-white rounded-lg font-semibold hover:bg-white hover:text-purple-600 transition">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+<section id="about" class="py-20 container mx-auto px-6" data-aos="fade-right">
+  <h2 class="text-3xl font-bold text-center mb-12">About Me</h2>
+  <div class="flex flex-col md:flex-row items-center gap-8">
+    <img src="aTHARVA.jpg" alt="Profile" class="w-40 h-40 rounded-full shadow-lg object-cover">
+    <p class="text-lg leading-relaxed">
+       I am a passionate Computer Science graduate with hands-on experience in Flutter, Kotlin, and Firebase. 
+  I have developed mobile apps, designed graphics, and explored machine learning projects. 
+  My goal is to create impactful solutions and share my creativity through both development and design. 
+  I also have a strong interest in social media engagement and digital marketing, where I focus on building meaningful online presence and outreach. 
+  Additionally, I am highly skilled in crafting effective AI prompts, leveraging generative AI tools to optimize productivity, creativity, and problem-solving. 
+  With this blend of technical expertise, design sense, and communication skills, I aim to deliver innovative and well-rounded solutions.
+</p>
+    </p>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="py-20 bg-gray-100">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-4xl font-bold mb-12">My Projects</h2>
+
+    <div class="grid md:grid-cols-3 gap-10">
+
+      <!-- Project 1: Community Fridge -->
+      <div class="project-card">
+        <div class="project-card-inner">
+          <!-- Front -->
+          <div class="project-card-front">
+            <img src="cm.jpg" alt="Community Fridge"  class="w-full h-68 object-cover rounded-t-2xl">
+            <div class="info">
+              <h3>Community Fridge</h3>
+              <p>Food donation app built with Kotlin & Firebase</p>
+              <p class="view-more">View More</p>
+            </div>
+          </div>
+          <!-- Back -->
+          <div class="project-card-back">
+            <h3>Community Fridge</h3>
+            <p>An Android app that minimizes food waste by enabling users to donate surplus food or contribute directly to community fridges in local stores</p>
+            <a href="COMMUNITY FRIDGE BLACKBOOK OG.pdf" target="_blank">Download PDF</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2: Positive Focus -->
+      <div class="project-card">
+        <div class="project-card-inner">
+          <!-- Front -->
+          <div class="project-card-front">
+            <img src="pff2.jpg" alt="Positive Focus" class="w-full h-68 object-cover rounded-t-2xl">
+            <div class="info">
+              <h3>Positive Focus</h3>
+              <p>A mental wellness app for daily positivity.</p>
+              <p class="view-more">View More</p>
+            </div>
+          </div>
+          <!-- Back -->
+          <div class="project-card-back">
+            <h3>Positive Focus</h3>
+            <p>This Flutter-based app reduces stress by providing daily challenges, motivational quotes, mindfulness sessions, and personalized mood themes.</p>
+            <a href="POSITIVE FOCUS BLACKBOOK OG.pdf" target="_blank">Download PDF</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3: Civic Chain -->
+      <div class="project-card">
+        <div class="project-card-inner">
+          <!-- Front -->
+          <div class="project-card-front">
+            <img src="CC.jpg" alt="Civic Chain">
+            <div class="info">
+              <h3>Civic Chain</h3>
+              <p>Blockchain-powered civic engagement platform.</p>
+              <p class="view-more">View More</p>
+            </div>
+          </div>
+          <!-- Back -->
+          <div class="project-card-back">
+            <h3>Civic Chain</h3>
+            <p>CivicChain allows citizens to report and track local issues like potholes or garbage, with transparency powered by blockchain verification.</p>
+            <a href="docs/civic_chain.pdf" target="_blank">Download PDF</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CSS for Flip Cards -->
+<style>
+.project-card {
+  perspective: 1000px;
+  width: 320px;
+  height: 480px; /* taller card */
+  margin: 0 auto;
+}
+.project-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+.project-card:hover .project-card-inner {
+  transform: rotateY(180deg);
+}
+.project-card-front,
+.project-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  background: white;
+}
+/* Front */
+.project-card-front img {
+  width: 100%;
+  height: 70%;
+  object-fit: contain; /* show full image without cropping */
+  background: #f9f9f9;
+  padding: 8px;
+}
+.project-card-front .info {
+  padding: 15px;
+  text-align: center;
+}
+.project-card-front h3 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+.project-card-front p {
+  font-size: 0.95rem;
+  color: #444;
+}
+.project-card-front .view-more {
+  margin-top: 10px;
+  font-weight: bold;
+  color: purple;
+  cursor: pointer;
+}
+/* Back */
+.project-card-back {
+  background: linear-gradient(135deg, #7e22ce, #9333ea);
+  color: white;
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+.project-card-back a {
+  margin-top: 15px;
+  color: white;
+  text-decoration: underline;
+  font-weight: bold;
+  cursor: pointer;
+}
+</style>
+
+ <!-- Graphics Section -->
+<section id="graphics" class="py-20 container mx-auto px-6" data-aos="zoom-in">
+  <h2 class="text-3xl font-bold text-center mb-12">Graphics & UI Work</h2>
+  <div class="grid gap-6 md:grid-cols-3">
+    
+    <!-- Artwork 1 -->
+    <div class="relative group">
+      <img src="kk.png" alt="Artwork 1" class="rounded-lg shadow-lg w-full h-106 object-cover hover:scale-105 transition-transform duration-300">
+      <div class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-lg">
+        Artwork 1
+      </div>
+    </div>
+
+    <!-- Artwork 2 -->
+    <div class="relative group">
+      <img src="wk.png" alt="Artwork 2" class="rounded-lg shadow-lg w-full h-106 object-cover hover:scale-105 transition-transform duration-300">
+      <div class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-lg">
+        Artwork 2
+      </div>
+    </div>
+
+    <!-- Artwork 3 -->
+    <div class="relative group">
+      <img src="figmaat.jpg" alt="Artwork 3" class="rounded-lg shadow-lg w-full h-106 object-cover hover:scale-105 transition-transform duration-300">
+      <div class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-lg">
+        Artwork 3
+      </div>
+    </div>
+	
+	<!-- Artwork 4 -->
+    <div class="relative group">
+      <img src="figmacc.jpg" alt="Artwork 3" class="rounded-lg shadow-lg w-full h-106 object-cover hover:scale-105 transition-transform duration-300">
+      <div class="absolute top-4 left-4 bg-purple-600 text-white text-xs font-semibold px-3 py-1 rounded-full shadow-lg">
+        Artwork 4
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-100" data-aos="fade-up">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-6">Contact Me</h2>
+      <p class="mb-6">Feel free to reach out for collaborations or opportunities.</p>
+      <a href="mailto:atharvatawde505@gmail.com" class="px-6 py-3 bg-purple-600 text-white rounded-lg font-semibold hover:bg-purple-700 transition">Send Email</a>
+      <div class="flex justify-center gap-6 mt-6">
+        <a href="https://www.linkedin.com/in/atharvatawde/" class="text-purple-600 hover:text-purple-800">LinkedIn</a>
+        <a href="https://github.com/Masterhihi" class="text-purple-600 hover:text-purple-800">GitHub</a>
+        <a href="#" class="text-purple-600 hover:text-purple-800">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white text-center py-4 border-t">
+    <p>&copy; 2025 Atharva Tawde. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS for Navbar Scroll Effect & AOS Init -->
+  <script>
+    // Navbar background change on scroll
+    window.addEventListener("scroll", function() {
+      const navbar = document.getElementById("navbar");
+      if (window.scrollY > 50) {
+        navbar.classList.add("scrolled");
+      } else {
+        navbar.classList.remove("scrolled");
+      }
+    });
+
+    // Initialize AOS animations
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
